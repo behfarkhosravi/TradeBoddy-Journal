@@ -122,13 +122,14 @@
         "entryFeeRate": 0.0005853886980955354,
         "exitFeeRate": 0.0005853886980955354,
         "currentPrice": 47070.1,
-        "maxFavorablePrice": 100,
+        "maxFavorablePrice": 47865.725,
         "tradeType": "swing",
         "emotion": "notRecorded",
         "planAdherence": "notRecorded",
         "timeframe": "15m",
         "checklist": [],
-        "note": "Demo trade #1 (Loss, realized $-3.74). Close price $47,070.1. Planned SL $47229.53 (~75.0% ROE). Highest $100."
+        "note": "Demo trade #1 (Loss, realized -$3.74). Close price $47,070.1. Planned SL $47229.53 (~75.0% ROE).",
+        "maxAdversePrice": 46910.975
       },
       {
         "id": "demo-log-002",
@@ -161,13 +162,14 @@
         "entryFeeRate": 0.0004814814814814815,
         "exitFeeRate": 0.0004814814814814815,
         "currentPrice": 47374.2,
-        "maxFavorablePrice": 60,
+        "maxFavorablePrice": 47279.1654,
         "tradeType": "scalp",
         "emotion": "notRecorded",
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #2 (Win, realized $0.34). Close price $47,374.2. Planned SL $47992.47 (~75.0% ROE). Highest $60."
+        "note": "Demo trade #2 (Win, realized +$0.34). Close price $47,374.2. Planned SL $47992.47 (~75.0% ROE).",
+        "maxAdversePrice": 47612.3346
       },
       {
         "id": "demo-log-003",
@@ -200,14 +202,14 @@
         "entryFeeRate": 0.0006029691663494481,
         "exitFeeRate": 0.0006029691663494481,
         "currentPrice": 46910.9,
-        "maxAdversePrice": 46700,
-        "maxFavorablePrice": 47750,
+        "maxAdversePrice": 47524.15,
+        "maxFavorablePrice": 46788.25,
         "tradeType": "scalp",
         "emotion": "notRecorded",
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #3 (Win, realized $2.43). Close price $46,910.9. Planned SL $47875.51 (~75.0% ROE). Range $46,700 - $47,750."
+        "note": "Demo trade #3 (Win, realized +$2.43). Close price $46,910.9. Planned SL $47875.51 (~75.0% ROE)."
       },
       {
         "id": "demo-log-004",
@@ -245,7 +247,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #4 (Win, realized $2.48). Close price $46,241.6. Planned SL $47175.79 (~75.0% ROE)."
+        "note": "Demo trade #4 (Win, realized +$2.48). Close price $46,241.6. Planned SL $47175.79 (~75.0% ROE).",
+        "maxFavorablePrice": 46124.825,
+        "maxAdversePrice": 46825.475
       },
       {
         "id": "demo-log-005",
@@ -283,7 +287,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #5 (Win, realized $2.26). Close price $46,813.6. Planned SL $45959.07 (~75.0% ROE)."
+        "note": "Demo trade #5 (Win, realized +$2.26). Close price $46,813.6. Planned SL $45959.07 (~75.0% ROE).",
+        "maxFavorablePrice": 46911.175,
+        "maxAdversePrice": 46325.725
       },
       {
         "id": "demo-log-006",
@@ -321,7 +327,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #6 (Win, realized $0.31). Close price $47,398.8. Planned SL $47999.95 (~100.0% ROE)."
+        "note": "Demo trade #6 (Win, realized +$0.31). Close price $47,398.8. Planned SL $47999.95 (~100.0% ROE).",
+        "maxFavorablePrice": 47303.7506,
+        "maxAdversePrice": 47619.7494
       },
       {
         "id": "demo-log-007",
@@ -359,7 +367,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #7 (Loss, realized $-4.47). Close price $47,032.2. Planned SL $47032.52 (~100.0% ROE)."
+        "note": "Demo trade #7 (Loss, realized -$4.47). Close price $47,032.2. Planned SL $47032.52 (~100.0% ROE).",
+        "maxFavorablePrice": 47626.45,
+        "maxAdversePrice": 46913.35
       },
       {
         "id": "demo-log-008",
@@ -397,7 +407,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "15m",
         "checklist": [],
-        "note": "Demo trade #8 (Win, realized $0.57). Close price $49,606.8. Planned SL $47684.74 (~5.0% ROE)."
+        "note": "Demo trade #8 (Win, realized +$0.57). Close price $49,606.8. Planned SL $47684.74 (~5.0% ROE).",
+        "maxFavorablePrice": 49966.9,
+        "maxAdversePrice": 47806.3
       },
       {
         "id": "demo-log-009",
@@ -435,7 +447,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #9 (Loss, realized $-1.54). Close price $1,443.61. Planned SL $1447.84 (~50.0% ROE)."
+        "note": "Demo trade #9 (Loss, realized -$1.54). Close price $1,443.61. Planned SL $1447.84 (~50.0% ROE).",
+        "maxFavorablePrice": 1430.633,
+        "maxAdversePrice": 1446.477
       },
       {
         "id": "demo-log-010",
@@ -468,13 +482,14 @@
         "entryFeeRate": 0.0005699481865284974,
         "exitFeeRate": 0.0005699481865284974,
         "currentPrice": 1460.89,
-        "maxAdversePrice": 1427.63,
+        "maxAdversePrice": 1437.3525,
         "tradeType": "scalp",
         "emotion": "notRecorded",
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #10 (Win, realized $2.44). Close price $1,460.89. Planned SL $1427.64 (~50.0% ROE). Lowest $1,427.63."
+        "note": "Demo trade #10 (Win, realized +$2.44). Close price $1,460.89. Planned SL $1427.64 (~50.0% ROE).",
+        "maxFavorablePrice": 1465.5975
       },
       {
         "id": "demo-log-011",
@@ -512,7 +527,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #11 (Loss, realized $-3.71). Close price $50,375.2. Planned SL $50209.73 (~75.0% ROE)."
+        "note": "Demo trade #11 (Loss, realized -$3.71). Close price $50,375.2. Planned SL $50209.73 (~75.0% ROE).",
+        "maxFavorablePrice": 49546.95,
+        "maxAdversePrice": 50540.85
       },
       {
         "id": "demo-log-012",
@@ -550,7 +567,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #12 (Win, realized $0.71). Close price $1,523.74. Planned SL $1543.18 (~75.0% ROE)."
+        "note": "Demo trade #12 (Win, realized +$0.71). Close price $1,523.74. Planned SL $1543.18 (~75.0% ROE).",
+        "maxFavorablePrice": 1520.6842,
+        "maxAdversePrice": 1530.9558
       },
       {
         "id": "demo-log-013",
@@ -588,7 +607,9 @@
         "planAdherence": "notRecorded",
         "timeframe": "1m",
         "checklist": [],
-        "note": "Demo trade #13 (Win, realized $2.17). Close price $50,861.6. Planned SL $49923.52 (~75.0% ROE)."
+        "note": "Demo trade #13 (Win, realized +$2.17). Close price $50,861.6. Planned SL $49923.52 (~75.0% ROE).",
+        "maxFavorablePrice": 50970.05,
+        "maxAdversePrice": 50319.35
       }
     ]
   }
